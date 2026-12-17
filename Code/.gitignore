@@ -1,0 +1,7 @@
+# Private folders
+Project Files/
+
+# Python clutter
+__pycache__/
+venv/
+.venv/
